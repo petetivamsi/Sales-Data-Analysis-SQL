@@ -1,19 +1,17 @@
-CREATE DATABASE Sales_Analysis;
-GO
 
 USE Sales_Analysis;
 GO
 
-CREATE TABLE Sales
+CREATE TABLE Sales_30
 (
-    Order_ID INT,
+    Order_ID INT PRIMARY KEY,
     Order_Date DATE,
-    Customer_Name VARCHAR(50),
     Product VARCHAR(50),
     Category VARCHAR(50),
     City VARCHAR(50),
     Quantity INT,
-    Sales DECIMAL(10,2),
-    Profit DECIMAL(10,2),
-    Customer_ID INT
+    Unit_Price DECIMAL(10,2),
+    Payment_Mode VARCHAR(30),
+    Salesperson VARCHAR(50),
+    Total_Sales DECIMAL(10,2)
 );
